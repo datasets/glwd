@@ -60,5 +60,8 @@
   "bugs": {
     "url": "https://github.com/datasets/glwd/issues"
   },
-  "homepage": "https://github.com/datasets/glwd"
+  "homepage": "https://github.com/datasets/glwd",
+  "has_solutions": [
+    "global-country-region-reference-data"
+  ]
 }
