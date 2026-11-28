@@ -7,10 +7,12 @@
     "type": "git",
     "url": "git://github.com/datasets/glwd.git"
   },
-  "sources": [{
-    "name": "Global Lakes and Wetlands Database",
-    "web": "http://worldwildlife.org/pages/global-lakes-and-wetlands-database"
-  }],
+  "sources": [
+    {
+      "name": "Global Lakes and Wetlands Database",
+      "web": "http://worldwildlife.org/pages/global-lakes-and-wetlands-database"
+    }
+  ],
   "keywords": [
     "topojson",
     "shapefile",
@@ -23,38 +25,44 @@
     "geodata",
     "vector"
   ],
-  "licenses": [{
-    "type": "ODC-PDDL",
-    "url": "http://opendatacommons.org/licenses/pddl/1.0/"
-  }],
+  "licenses": [
+    {
+      "type": "ODC-PDDL",
+      "url": "http://opendatacommons.org/licenses/pddl/1.0/"
+    }
+  ],
   "resources": [
     {
-      "name": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide, and includes extensive attribute data.",
+      "name": "glwd-1-geojson",
       "path": "json/glwd_1.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-      "bytes": 28006
+      "bytes": 28006,
+      "description": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide, and includes extensive attribute data."
     },
     {
-      "name": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide, and includes extensive attribute data.",
+      "name": "glwd-1-topojson",
       "path": "json/glwd_1.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes":   8923
+      "bytes": 8923,
+      "description": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide, and includes extensive attribute data."
     },
     {
-      "name": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1. Compressed because it exceeds GitHub's 100k file limit.",
-      "path": "json/glwd_2.zip",
+      "name": "glwd-2-zip",
+      "path": "json/glwd_2.geojson.zip",
       "format": "compressed geojson",
       "mediatype": "application/json",
-      "bytes": 30188
+      "bytes": 30188,
+      "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1. Compressed because it exceeds GitHub's 100k file limit."
     },
     {
-      "name": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1.",
+      "name": "glwd-2-topojson",
       "path": "json/glwd_2.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes":  50406
+      "bytes": 50406,
+      "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1."
     }
   ],
   "bugs": {
