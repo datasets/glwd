@@ -2,7 +2,7 @@
  "name": "glwd",
  "title": "Global Lakes and Wetlands Database",
  "version": "0.1.0",
- "description": "The Caspian Sea covers about 380,000 km², more than the next five largest lakes combined. The database maps the outlines of the world's 3,067 largest lakes and 654 largest reservoirs, plus about 245,000 smaller lakes, reservoirs and rivers, as GeoJSON and shapefiles; it is WWF's Global Lakes and Wetlands Database, published in 2004.",
+ "description": "The Caspian Sea covers about 380,000 km², more than the next five largest lakes combined. The database maps the outlines of the world's 3,067 largest lakes and 654 largest reservoirs, plus about 245,000 smaller lakes, reservoirs and rivers, as GeoJSON and shapefiles; it is WWF's Global Lakes and Wetlands Database, published in 2004. Version 2 (2025, open licence) has replaced it. Non-commercial use only.",
  "repository": {
   "type": "git",
   "url": "git://github.com/datasets/glwd.git"
@@ -10,7 +10,13 @@
  "sources": [
   {
    "name": "Global Lakes and Wetlands Database",
-   "web": "http://worldwildlife.org/pages/global-lakes-and-wetlands-database"
+   "title": "Global Lakes and Wetlands Database, version 1 (Lehner and Döll, 2004), WWF",
+   "path": "https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database"
+  },
+  {
+   "name": "GLWD version 2",
+   "title": "GLWD version 2 (2025), which replaces this version and is CC BY 4.0",
+   "path": "https://www.hydrosheds.org/products/glwd"
   }
  ],
  "keywords": [
@@ -27,8 +33,9 @@
  ],
  "licenses": [
   {
-   "type": "ODC-PDDL",
-   "url": "http://opendatacommons.org/licenses/pddl/1.0/"
+   "name": "GLWD-v1-terms",
+   "title": "GLWD version 1 terms (non-commercial scientific, conservation and educational use; no redistribution)",
+   "path": "https://github.com/datasets/glwd/blob/main/shp/level-01/GLWD_Data_Disclaimer.pdf"
   }
  ],
  "resources": [
@@ -71,5 +78,182 @@
  "homepage": "https://github.com/datasets/glwd",
  "has_solutions": [
   "global-country-region-reference-data"
+ ],
+ "views": [
+  {
+   "name": "top",
+   "title": "The Caspian Sea is bigger than the next five largest lakes combined",
+   "description": "Area of the 12 largest lakes in the database, square kilometres. The outlines date from 2004 or earlier: the Aral Sea is drawn at its old size of about 66,000 square kilometres and has since almost dried up.",
+   "resources": [
+    "glwd-1-geojson"
+   ],
+   "specType": "vega-lite",
+   "spec": {
+    "width": "container",
+    "height": 330,
+    "layer": [
+     {
+      "data": {
+       "values": [
+        {
+         "lake": "Caspian Sea",
+         "area": 378119
+        },
+        {
+         "lake": "Lake Superior",
+         "area": 81936
+        },
+        {
+         "lake": "Lake Victoria",
+         "area": 67075
+        },
+        {
+         "lake": "Aral Sea (before it shrank)",
+         "area": 65967
+        },
+        {
+         "lake": "Lake Huron",
+         "area": 59756
+        },
+        {
+         "lake": "Lake Michigan",
+         "area": 57399
+        },
+        {
+         "lake": "Lake Tanganyika",
+         "area": 32820
+        },
+        {
+         "lake": "Lake Baikal",
+         "area": 31925
+        },
+        {
+         "lake": "Great Bear Lake",
+         "area": 30530
+        },
+        {
+         "lake": "Lake Malawi",
+         "area": 29252
+        },
+        {
+         "lake": "Great Slave Lake",
+         "area": 27816
+        },
+        {
+         "lake": "Lake Erie",
+         "area": 25691
+        }
+       ]
+      },
+      "mark": {
+       "type": "bar",
+       "color": "#111827"
+      },
+      "encoding": {
+       "y": {
+        "field": "lake",
+        "type": "nominal",
+        "sort": null,
+        "title": null,
+        "axis": {
+         "labelLimit": 260
+        }
+       },
+       "x": {
+        "field": "area",
+        "type": "quantitative",
+        "title": "Area (square kilometres)",
+        "axis": {
+         "format": ",.0f"
+        }
+       }
+      }
+     },
+     {
+      "data": {
+       "values": [
+        {
+         "lake": "Caspian Sea",
+         "area": 378119
+        },
+        {
+         "lake": "Lake Superior",
+         "area": 81936
+        },
+        {
+         "lake": "Lake Victoria",
+         "area": 67075
+        },
+        {
+         "lake": "Aral Sea (before it shrank)",
+         "area": 65967
+        },
+        {
+         "lake": "Lake Huron",
+         "area": 59756
+        },
+        {
+         "lake": "Lake Michigan",
+         "area": 57399
+        },
+        {
+         "lake": "Lake Tanganyika",
+         "area": 32820
+        },
+        {
+         "lake": "Lake Baikal",
+         "area": 31925
+        },
+        {
+         "lake": "Great Bear Lake",
+         "area": 30530
+        },
+        {
+         "lake": "Lake Malawi",
+         "area": 29252
+        },
+        {
+         "lake": "Great Slave Lake",
+         "area": 27816
+        },
+        {
+         "lake": "Lake Erie",
+         "area": 25691
+        }
+       ]
+      },
+      "mark": {
+       "type": "text",
+       "align": "left",
+       "dx": 4
+      },
+      "encoding": {
+       "y": {
+        "field": "lake",
+        "type": "nominal",
+        "sort": null,
+        "title": null,
+        "axis": {
+         "labelLimit": 260
+        }
+       },
+       "x": {
+        "field": "area",
+        "type": "quantitative",
+        "title": "Area (square kilometres)",
+        "axis": {
+         "format": ",.0f"
+        }
+       },
+       "text": {
+        "field": "area",
+        "type": "quantitative",
+        "format": ",.0f"
+       }
+      }
+     }
+    ]
+   }
+  }
  ]
 }
