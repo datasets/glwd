@@ -164,7 +164,19 @@
         "type": "quantitative",
         "title": "Area (square kilometres)",
         "axis": {
-         "format": ",.0f"
+         "format": ",.0f",
+         "values": [
+          0,
+          200000,
+          400000
+         ]
+        },
+        "scale": {
+         "domain": [
+          0,
+          520000
+         ],
+         "nice": false
         }
        }
       }
@@ -242,15 +254,32 @@
         "type": "quantitative",
         "title": "Area (square kilometres)",
         "axis": {
-         "format": ",.0f"
+         "format": ",.0f",
+         "values": [
+          0,
+          200000,
+          400000
+         ]
+        },
+        "scale": {
+         "domain": [
+          0,
+          520000
+         ],
+         "nice": false
         }
        },
        "text": {
-        "field": "area",
-        "type": "quantitative",
-        "format": ",.0f"
+        "field": "label",
+        "type": "nominal"
        }
-      }
+      },
+      "transform": [
+       {
+        "calculate": "format(round(datum.area / 1000) * 1000, ',')",
+        "as": "label"
+       }
+      ]
      }
     ]
    }
