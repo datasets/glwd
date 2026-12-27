@@ -9,6 +9,7 @@ Global Lakes and Wetlands Database Levels 1 and 2 Polygons as GeoJSON (.geojson/
 
 ## Before you use it
 
+- **No wetlands in the GeoJSON.** The GeoJSON and TopoJSON files hold lakes, reservoirs and rivers (levels 1 and 2). The wetlands are in level 3, a raster grid in [shp/level-03](shp/level-03).
 - **This is the 2004 version.** The outlines are older still: the Aral Sea is drawn at about 66,000 km², its size before it dried up. For current work use [version 2](https://www.hydrosheds.org/products/glwd), published in 2025 under a CC BY 4.0 licence.
 - **Non-commercial use only.** The authors allow version 1 to be used "for non-commercial scientific, conservation and educational purposes" and say users may not republish or redistribute it. Their full terms are in [GLWD_Data_Disclaimer.pdf](shp/level-01/GLWD_Data_Disclaimer.pdf). This page used to call the data public domain, which was wrong.
 

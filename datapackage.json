@@ -2,7 +2,7 @@
  "name": "glwd",
  "title": "Global Lakes and Wetlands Database",
  "version": "0.1.0",
- "description": "The Caspian Sea covers about 380,000 km², more than the next five largest lakes combined. The database maps the outlines of the world's 3,067 largest lakes and 654 largest reservoirs, plus about 245,000 smaller lakes, reservoirs and rivers, as GeoJSON and shapefiles; it is WWF's Global Lakes and Wetlands Database, published in 2004. Version 2 (2025, open licence) has replaced it. Non-commercial use only.",
+ "description": "The Caspian Sea covers about 380,000 km², more than the next five largest lakes combined. The database maps the outlines of the world's 3,067 largest lakes and 654 largest reservoirs, plus about 245,000 smaller lakes, reservoirs and rivers, as GeoJSON and shapefiles; it is WWF's Global Lakes and Wetlands Database, published in 2004. The wetlands are not in these files, only in a raster grid in the repository. Version 2 (2025, open licence) has replaced it. Non-commercial use only.",
  "repository": {
   "type": "git",
   "url": "git://github.com/datasets/glwd.git"
@@ -53,7 +53,7 @@
    "format": "topojson",
    "mediatype": "application/json",
    "bytes": 8923681,
-   "description": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide, and includes extensive attribute data."
+   "description": "Level 1 (GLWD-1) comprises the 3,067 largest lakes (area ≥ 50 km2) and 654 largest reservoirs (storage capacity ≥ 0.5 km3) worldwide. Outlines only: the names, areas and other attributes are in the GeoJSON."
   },
   {
    "name": "glwd-2-zip",
@@ -61,7 +61,7 @@
    "format": "compressed geojson",
    "mediatype": "application/json",
    "bytes": 30188209,
-   "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1. Compressed because it exceeds GitHub's 100k file limit."
+   "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1. Compressed because it exceeds GitHub's 100 MB file limit."
   },
   {
    "name": "glwd-2-topojson",
@@ -69,7 +69,7 @@
    "format": "topojson",
    "mediatype": "application/json",
    "bytes": 50406127,
-   "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1."
+   "description": "Level 2 (GLWD-2) comprises permanent open water bodies with a surface area ≥ 0.1 km2 excluding the water bodies contained in GLWD-1. Outlines only: the areas and types are in the zipped GeoJSON."
   }
  ],
  "bugs": {
