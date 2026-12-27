@@ -108,7 +108,7 @@
          "area": 67075
         },
         {
-         "lake": "Aral Sea (before it shrank)",
+         "lake": "Aral Sea (old size)",
          "area": 65967
         },
         {
@@ -174,7 +174,7 @@
         "scale": {
          "domain": [
           0,
-          520000
+          560000
          ],
          "nice": false
         }
@@ -197,7 +197,7 @@
          "area": 67075
         },
         {
-         "lake": "Aral Sea (before it shrank)",
+         "lake": "Aral Sea (old size)",
          "area": 65967
         },
         {
@@ -264,7 +264,7 @@
         "scale": {
          "domain": [
           0,
-          520000
+          560000
          ],
          "nice": false
         }
